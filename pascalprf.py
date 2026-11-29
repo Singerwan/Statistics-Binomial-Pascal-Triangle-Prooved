@@ -123,4 +123,4 @@ $"""
 st_markdown(markdown_text11)
 
 
-st.image("PascalTri.png",output_format="PNG")
+
