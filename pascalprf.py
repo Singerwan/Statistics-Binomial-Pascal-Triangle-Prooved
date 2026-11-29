@@ -123,5 +123,4 @@ $"""
 st_markdown(markdown_text11)
 
 
-st.title("Matrix Illustration")
-st.imgae("PascalTri.png",output_format="png")
+st.image("PascalTri.png",output_format="PNG")
